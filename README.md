@@ -46,7 +46,7 @@ Lokal testen: `npm run dev` (Wrangler mit Durable Objects, http://127.0.0.1:8787
 | Marktwert Fussballer | Top 25 europaeische Spieler | Mio. EUR |
 | Legenden — Alter | Fussball-Legenden der letzten 30 Jahre | Jahre |
 | Staedte der Welt | 25 bekannte Staedte weltweit, mit Foto des Wahrzeichens | Einwohner |
-| Allgemeinwissen | 6 Vorlagen, siehe unten | – |
+| Allgemeinwissen | 7 Vorlagen, siehe unten | – |
 
 ### Allgemeinwissen (eingebaut, mit Bildern und Quelle)
 
@@ -60,6 +60,7 @@ Die Quelle wird im Spiel unter dem Thema bzw. im Duell unter der Skala angezeigt
 | Laengste Fluesse | 20 Flusssysteme | km | [Wikipedia: List of river systems by length](https://en.wikipedia.org/wiki/List_of_river_systems_by_length) |
 | Berge der Welt | 21 bekannte Berge | m | Deutsche Wikipedia, Hoehenangaben der einzelnen Bergartikel (gerundet) |
 | Bundeslaender | 16 Bundeslaender nach Einwohnern | Einwohner | [Statistische Aemter des Bundes und der Laender](https://www.statistikportal.de/de/bevoelkerung/flaeche-und-bevoelkerung), Bevoelkerungsstand 2025, Basis Zensus 2022 |
+| Wie alt wird das Tier? | 25 Tiere nach hoechstem bekannten Alter (Rekord, kein Durchschnitt) | Jahre | [AnAge / Human Ageing Genomic Resources](https://genomics.senescence.info/species/) |
 
 Bilder: Flaggen und Wappen von Wikimedia Commons, sonst das Titelbild des jeweiligen Wikipedia-Artikels.
 

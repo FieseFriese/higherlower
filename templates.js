@@ -385,5 +385,41 @@ const TEMPLATES = {
       {name:'Saarland',value:1007342,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Wappen_des_Saarlands.svg/500px-Wappen_des_Saarlands.svg.png'},
       {name:'Bremen',value:706915,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Bremen_Wappen%28Mittel%29.svg/500px-Bremen_Wappen%28Mittel%29.svg.png'}
     ]
+  },
+  tieralter: {
+    label: 'Wie alt wird das Tier?',
+    icon: '⌛︎',
+    category: 'Allgemeinwissen',
+    topic: 'Höchstes bekanntes Alter von Tieren',
+    unit: 'Jahre',
+    source: 'AnAge – Datenbank für Alterung und Lebensspanne von Tieren (Human Ageing Genomic Resources), Wert „Maximum longevity“',
+    sourceUrl: 'https://genomics.senescence.info/species/',
+    entries: [
+      {name:'Grönlandhai',value:392,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Somniosus_microcephalus_okeanos.jpg/500px-Somniosus_microcephalus_okeanos.jpg'},
+      {name:'Grönlandwal',value:211,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Bowhead_Whale_NOAA.jpg/500px-Bowhead_Whale_NOAA.jpg'},
+      {name:'Galápagos-Riesenschildkröte',value:177,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Galapagos_giant_tortoise_Geochelone_elephantopus.jpg/500px-Galapagos_giant_tortoise_Geochelone_elephantopus.jpg'},
+      {name:'Blauwal',value:110,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg/500px-Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg'},
+      {name:'Orca (Schwertwal)',value:90,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Killerwhales_jumping.jpg/500px-Killerwhales_jumping.jpg'},
+      {name:'Mississippi-Alligator',value:77,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/American_Alligator.jpg/500px-American_Alligator.jpg'},
+      {name:'Schimpanse',value:68,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg/500px-015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg'},
+      {name:'Afrikanischer Elefant',value:65,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg/500px-178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg'},
+      {name:'Flusspferd',value:61.2,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Portrait_Hippopotamus_in_the_water.jpg/500px-Portrait_Hippopotamus_in_the_water.jpg'},
+      {name:'Rosaflamingo',value:58.8,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/010_Greater_flamingos_male_and_female_in_the_Camargue_during_mating_season_Photo_by_Giles_Laurent.jpg/500px-010_Greater_flamingos_male_and_female_in_the_Camargue_during_mating_season_Photo_by_Giles_Laurent.jpg'},
+      {name:'Pferd',value:57,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Nokota_Horses_cropped.jpg/500px-Nokota_Horses_cropped.jpg'},
+      {name:'Delfin (Großer Tümmler)',value:51.6,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Tursiops_truncatus_01-cropped.jpg/500px-Tursiops_truncatus_01-cropped.jpg'},
+      {name:'Eisbär',value:43.8,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Polar_Bear_-_Alaska_%28cropped%29.jpg/500px-Polar_Bear_-_Alaska_%28cropped%29.jpg'},
+      {name:'Goldfisch',value:41,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Gold_fish1.jpg/500px-Gold_fish1.jpg'},
+      {name:'Giraffe',value:39.5,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Giraffe_Mikumi_National_Park.jpg/500px-Giraffe_Mikumi_National_Park.jpg'},
+      {name:'Großer Panda',value:36.8,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Grosser_Panda.JPG/500px-Grosser_Panda.JPG'},
+      {name:'Nacktmull',value:31,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Webs180130-rat.jpg/500px-Webs180130-rat.jpg'},
+      {name:'Hauskatze',value:30,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Siam_lilacpoint.jpg/500px-Siam_lilacpoint.jpg'},
+      {name:'Löwe',value:28,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg/500px-020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg'},
+      {name:'Hund',value:27,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Lengthy_body_Kanni.jpg/500px-Lengthy_body_Kanni.jpg'},
+      {name:'Rotes Riesenkänguru',value:25,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Red_kangaroo_-_melbourne_zoo.jpg/500px-Red_kangaroo_-_melbourne_zoo.jpg'},
+      {name:'Wolf',value:20.6,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Eurasian_wolf_2.jpg/500px-Eurasian_wolf_2.jpg'},
+      {name:'Meerschweinchen',value:12,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/George_the_amazing_guinea_pig.jpg/500px-George_the_amazing_guinea_pig.jpg'},
+      {name:'Honigbiene (Königin)',value:8,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Apis_mellifera_scutellata_1355021.jpg/500px-Apis_mellifera_scutellata_1355021.jpg'},
+      {name:'Hausmaus',value:4,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/8/8f/Mouse_white_background.jpg'}
+    ]
   }
 };
