@@ -146,6 +146,8 @@ label.field{display:block;font-size:.82rem;font-weight:750;color:#cbd5e1;margin-
 .gap.sel::before,.gap.sel::after{display:none}
 .ghost{display:flex;align-items:center;gap:12px;padding:8px 10px;margin:6px 0;border-radius:14px;border:2px solid var(--accent);background:color-mix(in srgb,var(--accent) 14%,#0e1626);text-align:left;animation:pop .18s ease-out}
 .ghost img,.ghost .ph{width:46px;height:46px;border-radius:10px;object-fit:cover;flex:none}
+/* Spielerfotos (Bild-URL endet auf #oben): Kopf statt Bildmitte zeigen */
+:is(.current,.item,.ghost,.thumbs) img[src$="#oben"]{object-position:50% 12%}
 /* Vereinslogos (Wikimedia-SVG) ganz zeigen statt beschneiden */
 :is(.current,.item,.ghost,.thumbs) img[src*=".svg/"][src*="logo" i]{object-fit:contain;background:#fff;padding:4px}
 .ghost .nm{flex:1;font-weight:800}

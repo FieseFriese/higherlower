@@ -140,6 +140,9 @@ body{background:radial-gradient(circle at 50% -15%,color-mix(in srgb,var(--accen
 .item-card.locked{cursor:default}
 .item-card:not(.reference):not(.locked){touch-action:none;-webkit-touch-callout:none;-webkit-user-drag:none}
 .item-card img{width:100%;height:100%;object-fit:cover}
+/* Spielerfotos (Bild-URL endet auf #oben): Kopf statt Bildmitte zeigen */
+.item-card img[src$="#oben"]{object-position:50% 12%}
+.item-card:has(.card-value.visible) img[src$="#oben"]{height:calc(100% - 20px);margin-top:20px}
 /* Vereinslogos (Wikimedia-SVG) ganz zeigen statt beschneiden, Platz fuer Name und Wert lassen */
 .item-card img[src*=".svg/"][src*="logo" i]{object-fit:contain;background:#fff;padding:5px 5px 19px}
 .item-card:has(.card-value.visible) img[src*=".svg/"][src*="logo" i]{padding-top:23px}
@@ -399,6 +402,7 @@ button:focus-visible,input:focus-visible{outline:3px solid color-mix(in srgb,var
   .item-card img[src*=".svg/"][src*="logo" i]{padding:3px 3px 16px}
   .item-card:has(.card-value.visible) img[src*=".svg/"][src*="logo" i]{padding:21px 3px 3px}
   .item-card:has(.card-value.visible):has(img[src*=".svg/"][src*="logo" i]) .card-label{display:none}
+  .item-card:has(.card-value.visible):has(img[src$="#oben"]) :is(.card-label,.card-unit){display:none}
   .pool-area{padding:10px}
   .arrow-row{padding:0}
   .p-card{min-width:100px;padding:4px 6px}
@@ -1209,6 +1213,12 @@ function onPoolDrop(e) {
 }
 
 // ===== CLICK MODE =====
+// Kartennamen sind auf dem Handy abgeschnitten: gewählte Karte ausgeschrieben zeigen
+function showFullName(id) {
+  const item = window._gameData.items.find(i => i.id === id);
+  if (item) setStatus((gameMode === 'players' ? players[currentPlayerIdx].name + ': ' : '') + item.name);
+}
+
 function onItemClick(e) {
   if (resolved || isChecking) return;
   if (Date.now() < suppressClickUntil) { e.stopPropagation(); return; }
@@ -1230,7 +1240,7 @@ function onItemClick(e) {
 
   // Auswahl toggeln
   if (selectedItemId === id) { selectedItemId = null; clearSelections(); }
-  else { clearSelections(); selectedItemId = id; card.classList.add('selected'); }
+  else { clearSelections(); selectedItemId = id; card.classList.add('selected'); showFullName(id); }
   // Drop-Zonen aktualisieren
   document.querySelectorAll('.drop-zone').forEach(dz => {
     dz.classList.toggle('clickable', selectedItemId !== null);
@@ -1333,6 +1343,7 @@ function onPointerDown(e) {
   if (checkedItems.has(id)) return;
   touchDragId = id;
   hideTooltip();
+  showFullName(id);
   const startX = e.clientX, startY = e.clientY;
   let moved = false;
 
