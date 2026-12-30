@@ -19,14 +19,31 @@ const TEMPLATES = {
   stadt: {
     label: 'Deutsche Städte',
     icon: '⌂',
-    topic: 'Einwohnerzahl Städte (Deutschland)',
+    topic: 'Einwohnerzahl der 20 größten deutschen Städte',
     unit: 'Einwohner',
+    source: 'Statistisches Bundesamt, Einwohner zum 31.12.2025 (Basis Zensus 2022), nach der Großstadt-Liste der deutschen Wikipedia',
+    sourceUrl: 'https://de.wikipedia.org/wiki/Liste_der_Gro%C3%9Fst%C3%A4dte_in_Deutschland',
     entries: [
-      {name:'Berlin',value:3748148},{name:'Hamburg',value:1899160},
-      {name:'München',value:1512491},{name:'Köln',value:1083498},
-      {name:'Frankfurt',value:773068},{name:'Stuttgart',value:626275},
-      {name:'Düsseldorf',value:621877},{name:'Leipzig',value:616093},
-      {name:'Dortmund',value:588250},{name:'Essen',value:582760}
+      {name:'Berlin (Brandenburger Tor)',value:3700577,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Brandenburger_Tor_abends.jpg/500px-Brandenburger_Tor_abends.jpg'},
+      {name:'Hamburg (Elbphilharmonie)',value:1869473,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Elbphilharmonie%2C_Hamburg.jpg/500px-Elbphilharmonie%2C_Hamburg.jpg'},
+      {name:'München (Frauenkirche)',value:1505036,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Frauenkirche_Munich_-_View_from_Peterskirche_Tower.jpg/500px-Frauenkirche_Munich_-_View_from_Peterskirche_Tower.jpg'},
+      {name:'Köln (Kölner Dom)',value:1025523,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/K%C3%B6lner_Dom_nachts_2013.jpg/500px-K%C3%B6lner_Dom_nachts_2013.jpg'},
+      {name:'Frankfurt (Römer)',value:760656,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Frankfurt_Am_Main-Roemerberg_19-27_von_Suedosten-20110307.jpg/500px-Frankfurt_Am_Main-Roemerberg_19-27_von_Suedosten-20110307.jpg'},
+      {name:'Düsseldorf (Rheinturm)',value:619444,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Rheinturm_-_Gesamtansicht_vom_Medienhafen.jpg/500px-Rheinturm_-_Gesamtansicht_vom_Medienhafen.jpg'},
+      {name:'Leipzig (Völkerschlachtdenkmal)',value:615932,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Leipzig_-_An_der_Tabaksm%C3%BChle_-_V%C3%B6lkerschlachtdenkmal_07_ies.jpg/500px-Leipzig_-_An_der_Tabaksm%C3%BChle_-_V%C3%B6lkerschlachtdenkmal_07_ies.jpg'},
+      {name:'Stuttgart (Fernsehturm)',value:609365,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Stuttgarter_Fernsehturm6.jpg/500px-Stuttgarter_Fernsehturm6.jpg'},
+      {name:'Dortmund (Signal Iduna Park)',value:600880,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Signal_iduna_park_stadium_dortmund_2.jpg/500px-Signal_iduna_park_stadium_dortmund_2.jpg'},
+      {name:'Bremen (Rathaus)',value:588413,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Rathaus_Bremen-msu-2021-8714-3.jpg/500px-Rathaus_Bremen-msu-2021-8714-3.jpg'},
+      {name:'Essen (Zeche Zollverein)',value:573618,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Aerial_image_of_shaft_12_of_the_Zollverein_Coal_Mine_Industrial_Complex_in_Essen_%28view_from_the_east%29.jpg/500px-Aerial_image_of_shaft_12_of_the_Zollverein_Coal_Mine_Industrial_Complex_in_Essen_%28view_from_the_east%29.jpg'},
+      {name:'Dresden (Frauenkirche)',value:562764,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/20120914210DR_Dresden_Neumarkt_Frauenkirche_von_S%C3%BCden.jpg/500px-20120914210DR_Dresden_Neumarkt_Frauenkirche_von_S%C3%BCden.jpg'},
+      {name:'Nürnberg (Kaiserburg)',value:531159,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/N%C3%BCrnberg_Burg_ArM.jpg/500px-N%C3%BCrnberg_Burg_ArM.jpg'},
+      {name:'Hannover (Neues Rathaus)',value:522803,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Neues_Rathaus_Hannover_Luftbild.JPG/500px-Neues_Rathaus_Hannover_Luftbild.JPG'},
+      {name:'Duisburg (Tiger & Turtle)',value:500810,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Duisburg_-_Angerpark_-_Tiger_and_Turtle_-_2018.jpg/500px-Duisburg_-_Angerpark_-_Tiger_and_Turtle_-_2018.jpg'},
+      {name:'Bochum (Bergbau-Museum)',value:358880,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Bergbaumuseum_Sommer_2013.jpg/500px-Bergbaumuseum_Sommer_2013.jpg'},
+      {name:'Wuppertal (Schwebebahn)',value:357243,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Schwebebahn_G15.jpg/500px-Schwebebahn_G15.jpg'},
+      {name:'Bielefeld (Sparrenburg)',value:331419,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Aerial_image_of_Sparrenberg_Castle_%28view_from_the_southwest%29.jpg/500px-Aerial_image_of_Sparrenberg_Castle_%28view_from_the_southwest%29.jpg'},
+      {name:'Bonn (Poppelsdorfer Schloss)',value:323587,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Botgartenbonn19.jpg/500px-Botgartenbonn19.jpg'},
+      {name:'Mannheim (Wasserturm)',value:319536,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Mannheim_Wasserturm_Friedrichsplatz_1.jpg/500px-Mannheim_Wasserturm_Friedrichsplatz_1.jpg'}
     ]
   },
   streamer: {

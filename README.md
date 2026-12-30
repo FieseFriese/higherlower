@@ -41,7 +41,7 @@ Lokal testen: `npm run dev` (Wrangler mit Durable Objects, http://127.0.0.1:8787
 | Vorlage | Thema | Einheit |
 |---|---|---|
 | Stadionkapazitaet | Deutsche Fussballstadien | Zuschauer |
-| Einwohnerzahl Staedte | Deutsche Staedte | Einwohner |
+| Deutsche Staedte | Die 20 groessten Staedte mit Foto eines Wahrzeichens, Stand 31.12.2025 ([Quelle](https://de.wikipedia.org/wiki/Liste_der_Gro%C3%9Fst%C3%A4dte_in_Deutschland), Statistisches Bundesamt) | Einwohner |
 | Deutsche Twitch-Streamer | Twitch-Abonnenten | Abonnenten |
 | Marktwert Fussballer | Top 25 europaeische Spieler | Mio. EUR |
 | Legenden — Alter | Fussball-Legenden der letzten 30 Jahre | Jahre |
