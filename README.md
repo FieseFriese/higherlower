@@ -40,7 +40,7 @@ Lokal testen: `npm run dev` (Wrangler mit Durable Objects, http://127.0.0.1:8787
 
 | Vorlage | Thema | Einheit |
 |---|---|---|
-| Stadionkapazitaet | Deutsche Fussballstadien | Zuschauer |
+| Stadionkapazitaet | 15 deutsche Clubs mit Vereinslogo, Plaetze bei Ligaspielen, Stand Dezember 2026 ([Quelle](https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Fu%C3%9Fballstadien_in_Deutschland)) | Zuschauer |
 | Deutsche Staedte | Die 20 groessten Staedte mit Foto eines Wahrzeichens, Stand 31.12.2025 ([Quelle](https://de.wikipedia.org/wiki/Liste_der_Gro%C3%9Fst%C3%A4dte_in_Deutschland), Statistisches Bundesamt) | Einwohner |
 | Deutsche Twitch-Streamer | Twitch-Abonnenten | Abonnenten |
 | Marktwert Fussballer | Top 25 europaeische Spieler | Mio. EUR |

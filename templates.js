@@ -3,17 +3,26 @@ const TEMPLATES = {
   stadion: {
     label: 'Stadionkapazität',
     icon: '▥',
-    topic: 'Stadionkapazität',
+    topic: 'Stadionkapazität deutscher Fußballclubs (Ligaspiele)',
     unit: 'Zuschauer',
+    source: 'Deutsche Wikipedia: Fußball-Bundesliga 2026/27 und größte Fußballstadien; Berlin und Wolfsburg laut Stadionbetreiber bzw. Verein',
+    sourceUrl: 'https://de.wikipedia.org/wiki/Liste_der_gr%C3%B6%C3%9Ften_Fu%C3%9Fballstadien_in_Deutschland',
     entries: [
-      {name:'Borussia Dortmund',value:81365},{name:'FC Bayern München',value:75024},
-      {name:'FC Schalke 04',value:62271},{name:'Hertha BSC',value:74475},
-      {name:'VfB Stuttgart',value:60449},{name:'Eintracht Frankfurt',value:51500},
-      {name:'1. FC Köln',value:50000},{name:'Hamburger SV',value:57000},
-      {name:'Werder Bremen',value:42100},{name:'Borussia M\'gladbach',value:54042},
-      {name:'RB Leipzig',value:47069},{name:'Bayer Leverkusen',value:30210},
-      {name:'VfL Wolfsburg',value:30000},{name:'SC Freiburg',value:34700},
-      {name:'TSG Hoffenheim',value:30150}
+      {name:'Borussia Dortmund',value:81365,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Borussia_Dortmund_logo.svg/330px-Borussia_Dortmund_logo.svg.png'},
+      {name:'FC Bayern München',value:75024,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/FC_Bayern_M%C3%BCnchen_logo_%282024%29.svg/330px-FC_Bayern_M%C3%BCnchen_logo_%282024%29.svg.png'},
+      {name:'Hertha BSC',value:73779,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Hertha_BSC_Logo_2012.svg/330px-Hertha_BSC_Logo_2012.svg.png'},
+      {name:'FC Schalke 04',value:62271,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/FC_Schalke_04_Logo.svg/330px-FC_Schalke_04_Logo.svg.png'},
+      {name:'Eintracht Frankfurt',value:60100,imageUrl:'https://upload.wikimedia.org/wikipedia/de/thumb/3/32/Logo_Eintracht_Frankfurt_1998.svg/330px-Logo_Eintracht_Frankfurt_1998.svg.png'},
+      {name:'VfB Stuttgart',value:60058,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/VfB_Stuttgart_1893_Logo.svg/330px-VfB_Stuttgart_1893_Logo.svg.png'},
+      {name:'Hamburger SV',value:57000,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Hamburger_SV_logo.svg/330px-Hamburger_SV_logo.svg.png'},
+      {name:'Borussia M\'gladbach',value:54909,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Borussia_M%C3%B6nchengladbach_logo.svg/330px-Borussia_M%C3%B6nchengladbach_logo.svg.png'},
+      {name:'1. FC Köln',value:50000,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/1._FC_Koeln_Logo_2014%E2%80%93.svg/330px-1._FC_Koeln_Logo_2014%E2%80%93.svg.png'},
+      {name:'RB Leipzig',value:47800,imageUrl:'https://upload.wikimedia.org/wikipedia/en/thumb/0/04/RB_Leipzig_2014_logo.svg/330px-RB_Leipzig_2014_logo.svg.png'},
+      {name:'Werder Bremen',value:42100,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/SV-Werder-Bremen-Logo.svg/330px-SV-Werder-Bremen-Logo.svg.png'},
+      {name:'SC Freiburg',value:34700,imageUrl:'https://upload.wikimedia.org/wikipedia/de/thumb/b/bf/SC_Freiburg_Logo.svg/330px-SC_Freiburg_Logo.svg.png'},
+      {name:'Bayer Leverkusen',value:30210,imageUrl:'https://upload.wikimedia.org/wikipedia/de/thumb/f/f7/Bayer_Leverkusen_Logo.svg/330px-Bayer_Leverkusen_Logo.svg.png'},
+      {name:'TSG Hoffenheim',value:30150,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Logo_TSG_Hoffenheim.svg/330px-Logo_TSG_Hoffenheim.svg.png'},
+      {name:'VfL Wolfsburg',value:28917,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/VfL_Wolfsburg_logo_2026.svg/330px-VfL_Wolfsburg_logo_2026.svg.png'}
     ]
   },
   stadt: {
