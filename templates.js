@@ -20,9 +20,14 @@ const TEMPLATES = {
       {name:'RB Leipzig',value:47800,imageUrl:'https://upload.wikimedia.org/wikipedia/en/thumb/0/04/RB_Leipzig_2014_logo.svg/330px-RB_Leipzig_2014_logo.svg.png'},
       {name:'Werder Bremen',value:42100,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/SV-Werder-Bremen-Logo.svg/330px-SV-Werder-Bremen-Logo.svg.png'},
       {name:'SC Freiburg',value:34700,imageUrl:'https://upload.wikimedia.org/wikipedia/de/thumb/b/bf/SC_Freiburg_Logo.svg/330px-SC_Freiburg_Logo.svg.png'},
+      {name:'FSV Mainz 05',value:33305,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Logo_Mainz_05.svg/330px-Logo_Mainz_05.svg.png'},
+      {name:'FC Augsburg',value:30660,imageUrl:'https://upload.wikimedia.org/wikipedia/de/thumb/b/b5/Logo_FC_Augsburg.svg/330px-Logo_FC_Augsburg.svg.png'},
       {name:'Bayer Leverkusen',value:30210,imageUrl:'https://upload.wikimedia.org/wikipedia/de/thumb/f/f7/Bayer_Leverkusen_Logo.svg/330px-Bayer_Leverkusen_Logo.svg.png'},
       {name:'TSG Hoffenheim',value:30150,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Logo_TSG_Hoffenheim.svg/330px-Logo_TSG_Hoffenheim.svg.png'},
-      {name:'VfL Wolfsburg',value:28917,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/VfL_Wolfsburg_logo_2026.svg/330px-VfL_Wolfsburg_logo_2026.svg.png'}
+      {name:'VfL Wolfsburg',value:28917,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/VfL_Wolfsburg_logo_2026.svg/330px-VfL_Wolfsburg_logo_2026.svg.png'},
+      {name:'Union Berlin',value:22012,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/1._FC_Union_Berlin_Logo.svg/330px-1._FC_Union_Berlin_Logo.svg.png'},
+      {name:'SC Paderborn 07',value:15000,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/SC_Paderborn_07_Logo_new.svg/330px-SC_Paderborn_07_Logo_new.svg.png'},
+      {name:'SV Elversberg',value:10000,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/SV_Elversberg_Logo_2021.svg/330px-SV_Elversberg_Logo_2021.svg.png'}
     ]
   },
   stadt: {
