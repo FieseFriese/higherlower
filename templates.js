@@ -243,6 +243,42 @@ const TEMPLATES = {
       {name:'Vatikanstadt',value:0.44,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Flag_of_Vatican_City_%282023%E2%80%93present%29.svg/500px-Flag_of_Vatican_City_%282023%E2%80%93present%29.svg.png'}
     ]
   },
+  laender2: {
+    label: 'Länder nach Fläche 2',
+    icon: '⚐︎',
+    category: 'Allgemeinwissen',
+    topic: 'Gesamtfläche weiterer Länder (inkl. Binnengewässer)',
+    unit: 'km²',
+    source: 'Wikipedia: List of countries and dependencies by area (UN-Statistikabteilung, teils CIA World Factbook)',
+    sourceUrl: 'https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area',
+    entries: [
+      {name:'Kasachstan',value:2724910,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Flag_of_Kazakhstan.svg/500px-Flag_of_Kazakhstan.svg.png'},
+      {name:'DR Kongo',value:2344858,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Flag_of_the_Democratic_Republic_of_the_Congo.svg/500px-Flag_of_the_Democratic_Republic_of_the_Congo.svg.png'},
+      {name:'Saudi-Arabien',value:2149690,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Flag_of_Saudi_Arabia.svg/500px-Flag_of_Saudi_Arabia.svg.png'},
+      {name:'Mexiko',value:1964375,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/500px-Flag_of_Mexico.svg.png'},
+      {name:'Indonesien',value:1904569,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/500px-Flag_of_Indonesia.svg.png'},
+      {name:'Iran',value:1648195,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Flag_of_Iran.svg/500px-Flag_of_Iran.svg.png'},
+      {name:'Mongolei',value:1564116,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Mongolia.svg/500px-Flag_of_Mongolia.svg.png'},
+      {name:'Südafrika',value:1219090,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Flag_of_South_Africa.svg/500px-Flag_of_South_Africa.svg.png'},
+      {name:'Kolumbien',value:1138910,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Colombia.svg/500px-Flag_of_Colombia.svg.png'},
+      {name:'Nigeria',value:923768,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_Nigeria.svg/500px-Flag_of_Nigeria.svg.png'},
+      {name:'Frankreich (mit Übersee-Départements)',value:643801,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/500px-Flag_of_France.svg.png'},
+      {name:'Thailand',value:513120,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_Thailand.svg/500px-Flag_of_Thailand.svg.png'},
+      {name:'Norwegen (mit Spitzbergen)',value:386224,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Norway.svg/500px-Flag_of_Norway.svg.png'},
+      {name:'Finnland',value:338145,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Finland.svg/500px-Flag_of_Finland.svg.png'},
+      {name:'Polen',value:312685,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Flag_of_Poland.svg/500px-Flag_of_Poland.svg.png'},
+      {name:'Neuseeland',value:268838,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Flag_of_New_Zealand.svg/500px-Flag_of_New_Zealand.svg.png'},
+      {name:'Griechenland',value:131957,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Greece.svg/500px-Flag_of_Greece.svg.png'},
+      {name:'Island',value:103000,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Flag_of_Iceland.svg/500px-Flag_of_Iceland.svg.png'},
+      {name:'Portugal',value:92090,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Portugal.svg/500px-Flag_of_Portugal.svg.png'},
+      {name:'Irland',value:70273,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Flag_of_Ireland.svg/500px-Flag_of_Ireland.svg.png'},
+      {name:'Dänemark (ohne Grönland)',value:42947,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Flag_of_Denmark.svg/500px-Flag_of_Denmark.svg.png'},
+      {name:'Belgien',value:30528,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Belgium.svg/500px-Flag_of_Belgium.svg.png'},
+      {name:'Singapur',value:745,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Singapore.svg/500px-Flag_of_Singapore.svg.png'},
+      {name:'Liechtenstein',value:160,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Flag_of_Liechtenstein.svg/500px-Flag_of_Liechtenstein.svg.png'},
+      {name:'Monaco',value:2,imageUrl:'https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Flag_of_Monaco.svg/500px-Flag_of_Monaco.svg.png'}
+    ]
+  },
   fluesse: {
     label: 'Längste Flüsse',
     icon: '≈',
